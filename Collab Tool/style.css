@@ -1,0 +1,105 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+}
+
+#loginBox {
+  max-width: 400px;
+  margin: 80px auto;
+  background: white;
+  padding: 25px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+}
+
+#loginBox h2 {
+  color: #333;
+  margin-top: 0;
+}
+
+#loginBox input {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #999;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+#loginBox button, #topBar button {
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#loginBox button:hover, #topBar button:hover {
+  background-color: #3367d6;
+}
+
+#editorBox {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#topBar {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  border-radius: 5px 5px 0 0;
+}
+
+#topBar button {
+  padding: 4px 10px;
+  margin-left: 3px;
+}
+
+#usersBar {
+  background-color: #e8e8e8;
+  padding: 8px 10px;
+  font-size: 13px;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+}
+
+#usersList span {
+  padding: 2px 6px;
+  margin-right: 4px;
+  border-radius: 3px;
+  color: white;
+  font-size: 12px;
+}
+
+#editor {
+  width: 100%;
+  height: 500px;
+  padding: 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-top: none;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.codeMode {
+  font-family: "Courier New", monospace !important;
+  background-color: #1e1e1e !important;
+  color: #d4d4d4 !important;
+}
+
+#connStatus {
+  float: right;
+  font-size: 12px;
+  color: #ccc;
+}
+
+#cursorInfo {
+  font-size: 12px;
+  color: #666;
+}

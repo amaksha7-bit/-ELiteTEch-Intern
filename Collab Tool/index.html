@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Collab Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loginBox">
+    <h2>Real-Time Collaboration Tool</h2>
+    <p>Enter your name and a room name to join. Anyone who uses the same room name will edit the same document.</p>
+    <input type="text" id="nameInput" placeholder="Your name"><br>
+    <input type="text" id="roomInput" placeholder="Room name"><br>
+    <button id="joinBtn">Join Room</button>
+  </div>
+
+  <div id="editorBox" style="display:none;">
+    <div id="topBar">
+      <b>Room:</b> <span id="roomLabel"></span>
+      &nbsp;&nbsp;
+      <b>Mode:</b>
+      <button id="notesModeBtn">Notes</button>
+      <button id="codeModeBtn">Code</button>
+      &nbsp;&nbsp;
+      <span id="connStatus">connecting...</span>
+    </div>
+
+    <div id="usersBar">
+      Online: <span id="usersList"></span>
+    </div>
+
+    <textarea id="editor" placeholder="Start typing here..."></textarea>
+
+    <p id="cursorInfo"></p>
+  </div>
+
+  <script src="client.js"></script>
+</body>
+</html>
